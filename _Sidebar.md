@@ -1,4 +1,4 @@
-# **Introduction to Linux**
+# **1. Introduction to Linux**
 
 [General Information About Linux](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/General-information-about-Linux)
 
