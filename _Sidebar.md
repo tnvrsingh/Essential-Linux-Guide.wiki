@@ -1,5 +1,5 @@
-# Introduction to Linux
+# **Introduction to Linux**
 
-General Information About Linux
+[General Information About Linux](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/General-information-about-Linux)
 
-Why use Linux?
+[Why use Linux?](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Why-use-Linux%3F)
