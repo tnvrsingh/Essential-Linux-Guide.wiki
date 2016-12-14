@@ -15,4 +15,4 @@ You can discover other distributions here : https://distrowatch.com/
 
 If you're new to Linux - whether you're a Windows or a Mac user - go with Ubuntu. You'll feel right at home. Then you can move on to Debian or Fedora.
 
-If you have some previous experience with the shell or Linux itself, try goin with Gentoo or Arch. You can't go wrong either way. I advise you to research well before you take the plunge!
+If you have some previous experience with the shell or Linux itself, try going with Gentoo or Arch. You can't go wrong either way. I advise you to research well before you take the plunge!
