@@ -6,4 +6,5 @@ Most Linux distributions come with compilers and interpreters of various program
 
 3. **Perl** 
 
-> Python and Perl are supposed to be there because many system applications and scripts are written in either of those two.
+> Python and Perl are supposed to be there because many system utilities and scripts are written in or depend on either of those two.
+
