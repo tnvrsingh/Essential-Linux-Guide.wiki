@@ -7,9 +7,13 @@
 # **What is The Shell/Terminal**
 
 [Introduction to the terminal](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/The-Shell-(terminal))
+
 [Basic Commands](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Basic-Commands)
+
 [man pages](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/man-pages)
+
 [Nano Text Editor]
+
 [Vim Text Editor]
 
 # **Programmers guide**
