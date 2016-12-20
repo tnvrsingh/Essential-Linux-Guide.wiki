@@ -13,7 +13,9 @@ This command lists all the contents of the directory.
 3. **cd** - Change Directory
 This command accepts the folder name or the path to one to make the said folder the working directory.
 > cd Downloads
+
 > cd /
+
 > cd /bin
 
 
@@ -36,7 +38,9 @@ To delete a folder:
 1. **touch** - Create a file. 
 The ‘touch’ command creates an empty file with the name and extension mentioned (or not).
 >touch hello
+
 >touch index.html
+
 >touch install.sh
 
 
@@ -65,12 +69,15 @@ Copy Directory -
 
 Example:
 >cat index.html 
+
 >cat helloworld.c
+
 >cat hack.py
 
 5. nano or vim - a text editor to create or edit files
 
 >nano index.html
+
 >vim index.html
 
 If the file doesn't exist, nano or vim will create it for you.
