@@ -1,7 +1,7 @@
 Linux has an in-built software documentation for commands, system calls and library calls. This can help read in depth about commands, their attributes and usage.
 
 This software documentation is called manual page (man page). To get the manual page for a command you type :
->man <command_name>
+>man command_name
 
 Examples:
 >man ls
