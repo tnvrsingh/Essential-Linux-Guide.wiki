@@ -4,6 +4,8 @@
 
 [Why use Linux?](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Why-use-Linux%3F)
 
+[How to use this guide?](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/How-to-use-this-guide%3F)
+
 # **What is The Shell/Terminal**
 
 [Introduction to the terminal](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/The-Shell-(terminal))
