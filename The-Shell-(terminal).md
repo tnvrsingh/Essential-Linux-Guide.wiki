@@ -21,11 +21,3 @@ You can't get rid of this by pressing the backspace. This string of text is actu
 **$** - This dollar means a normal user (% in some systems). You want to be extra careful if this symbol is # instead of $ or %. That means you're running as root (Covered later).
 
 **~** - This means you're in the home directory. This is will be replaced by the current lowest directory you're working in (covered below in detail).
-
-### Now that you know what's in front of  you, let's begin with some basic commands!
-
-1. **pwd** - Print working directory. Type **pwd** and press enter. The output should be something like this: 
-> /home/kalol
-
-
-### Attributes!
