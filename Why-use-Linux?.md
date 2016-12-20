@@ -3,7 +3,7 @@ I mean, except a handful of computers are bundled with a Linux OS like Ubuntu. T
 
 **Not exactly**
 
-The supercomputers of the world - doing stuff from important stuff like mathematical research, crytography and millions of scientific calculations and research - **more than 99%** run on Linux!
+**More than 99%** of the supercomputers of the world run on Linux - performing mathematical research, crytography and millions of scientific calculations and research.
 
 The servers serving you websites from across the world - 70% of them run Linux or some version of UNIX.
 
