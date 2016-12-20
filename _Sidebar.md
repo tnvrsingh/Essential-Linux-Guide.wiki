@@ -7,6 +7,7 @@
 # **What is The Shell/Terminal**
 
 [Introduction to the terminal](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/The-Shell-(terminal))
+[Basic Commands](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Basic-Commands)
 
 # **Programmers guide**
 
