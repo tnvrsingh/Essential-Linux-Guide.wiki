@@ -21,4 +21,4 @@
 
 [Pre installed Compilers and Interpreters](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Pre-installed-Compilers-and-Interpreters)
 
-[Text Editors]()
+[Text Editors](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Text-Editors)
