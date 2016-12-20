@@ -2,7 +2,7 @@
 
 Linux is an operating system just like Microsoft's Windows and Apple's MacOS.
 
-Linux has different versions for any kind of user - from  beginners to professionals, there's one for everyone! These versions are called distributions - called distros. A few popular ones are for the desktop are: 
+Linux has different versions for any kind of user - from  beginners to professionals, there's one for everyone! These versions are called distributions (or distros). A few popular ones are for the desktop are: 
 
 * Ubuntu
 * Linux Mint
