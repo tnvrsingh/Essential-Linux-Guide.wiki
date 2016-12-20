@@ -14,10 +14,9 @@
 
 [man pages](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/man-pages)
 
-[Nano Text Editor]
-
-[Vim Text Editor]
 
 # **Programmers guide**
 
 [Pre installed Compilers and Interpreters](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Pre-installed-Compilers-and-Interpreters)
+
+[Text Editors]()
