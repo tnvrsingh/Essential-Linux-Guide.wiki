@@ -12,6 +12,8 @@
 
 [Basic Commands](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Basic-Commands)
 
+[How do I install applications]()
+
 [man pages](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/man-pages)
 
 
