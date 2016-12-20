@@ -6,9 +6,9 @@ Readers are encouraged to:
 
 1. Spend most of their time in Linux - even doing day to day activities like listening to music or browsing the web.
 
-2. Make Google, AskUbuntu (StackOverflow) and forums like [Linux Subreddit](https://www.reddit.com/r/linux/) and the [Ubuntu Subreddit](https://www.reddit.com/r/Ubuntu/) part of their daily reading routine.
+2. Make forums like AskUbuntu (StackOverflow), the [Linux Subreddit](https://www.reddit.com/r/linux/) and the [Ubuntu Subreddit](https://www.reddit.com/r/Ubuntu/) part of their daily reading routine. 
 
-3. Break stuff and try to fix it.
+3. Break stuff and try to fix it. Google and Stack Overflow are your best friends.
 
 4. Try to customize the machine to their liking.
 
