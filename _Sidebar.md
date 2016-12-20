@@ -8,6 +8,6 @@
 
 [Introduction to the terminal](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/The-Shell-(terminal))
 
-# **6. Programmers guide**
+# **Programmers guide**
 
 [Pre installed Compilers and Interpreters](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Pre-installed-Compilers-and-Interpreters)
