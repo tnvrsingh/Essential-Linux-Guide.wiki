@@ -16,6 +16,7 @@
 
 [man pages](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/man-pages)
 
+[Command Line Arguments and How To Use Them](https://github.com/tnvrsingh/Essential-Linux-Guide/wiki/Command-Line-Arguments-and-How-To-Use-Them)
 
 # **Programmers guide**
 
