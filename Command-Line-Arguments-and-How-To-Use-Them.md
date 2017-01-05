@@ -33,10 +33,15 @@ You can also get the list in the long listing  format by typing:
 This returns:
 
 > total 100
+
 > -rw-r--r-- 1 myname users 99485 Dec 18 15:43 gulp.pdf
+
 > -rwx------ 1 myname users     0 Jan  6 04:44 index.php
+
 > -rw-r--r-- 1 myname users     0 Dec 20 18:17 myfile
+
 > -rw-r--r-- 1 myname users     0 Jan  6 04:44 script.js
+
 > -rw-r--r-- 1 myname users     0 Jan  6 04:44 script.py
 
 Explained for the first file:
