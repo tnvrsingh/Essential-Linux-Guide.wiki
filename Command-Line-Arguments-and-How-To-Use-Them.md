@@ -42,11 +42,17 @@ This returns:
 Explained for the first file:
 
 -rw-r--r-- permissions
+
 1 : number of linked hard-links
+
 myname: owner of the file
+
 users: to which group this file belongs to
+
 99485: size
+
 Dec 18 15:43 modification/creation date and time
+
 gulp.pdf: file/directory name
 
 How do you get to know about arguments then? Do you Google them? What about when you don't have internet?
