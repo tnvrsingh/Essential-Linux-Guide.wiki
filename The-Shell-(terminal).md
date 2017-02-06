@@ -12,7 +12,7 @@ You'll see something like this:
 
 You can't get rid of this by pressing the backspace. This string of text is actually giving you some pretty important information.
 
-**myName**- This is the username which is currently logged in. Try making another user. It'll change to anotherUser@myComputersName when you're logged in as anotherUser.
+**myName**- This is the username which is currently logged in. Try making another user and switch to it. It'll change to anotherUser@myComputersName when you're logged in as anotherUser.
 
 **myComputerName** - This is the name of the machine. This can be something you like or localhost.
 
