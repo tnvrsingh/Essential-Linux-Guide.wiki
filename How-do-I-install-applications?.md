@@ -22,6 +22,11 @@ Example to install vlc:
 
 **Note**: On entering either of these commands you will be asked to enter the root password. You will not be able to install anything till you enter it.
 
+**EXPLORE**:
+
+Readers are encouraged to search on how to add a software repository. 
+For example you will need to add a repository (PPA) to install Sublime Text (a text editor)
+
 ### 2. From a package file
 
 If you've downloaded a .deb file from the internet, it can be used to install the software.
