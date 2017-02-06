@@ -2,7 +2,7 @@ Now that you know what's in front of  you, let's begin with some basic commands!
 
 ### Navigation
 1. **pwd** - Print working directory. Type **pwd** and press enter. The output should be something like this: 
-> /home/kalol
+> /home/Jack
 
 
 2. **ls** - List Command
