@@ -37,6 +37,7 @@ To delete a folder:
 
 1. **touch** - Create a file. 
 The ‘touch’ command creates an empty file with the name and extension mentioned (or not).
+
 >touch hello
 
 >touch index.html
