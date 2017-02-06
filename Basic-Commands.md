@@ -12,6 +12,7 @@ This command lists all the contents of the directory.
 
 3. **cd** - Change Directory
 This command accepts the folder name or the path to one to make the said folder the working directory.
+
 > cd Downloads
 
 > cd /
@@ -21,6 +22,7 @@ This command accepts the folder name or the path to one to make the said folder 
 
 4. **mkdir**  - Make Directory
 This command makes a directory with the specified name. If the name of the folder is not entered it will throw an error.
+
 >mkdir linux
 
 
