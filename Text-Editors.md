@@ -25,3 +25,13 @@ To find something in the file:
 
 These are some of the basic options. The rest are for the reader to explore as per their requirement.
 
+
+2. vim
+
+vim is a popular editor in the *nix community (having started wars with people using emacs)
+
+Here's an amazing tutorial to learn vim:
+
+[http://www.openvim.com/](Interactive Vim tutorial)
+
+You can also install "vimtutor" on your machine to get a tutorial inside the terminal.
