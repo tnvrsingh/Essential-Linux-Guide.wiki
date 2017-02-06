@@ -1,5 +1,5 @@
 ### Who uses Linux anyways? 
-I mean, except a handful of computers are bundled with a Linux OS like Ubuntu. The rest of world runs on Windows and Macs, right?
+I mean, a handful of computers are bundled with a Linux OS like Ubuntu. The rest of world runs on Windows and Macs, right?
 
 **Not exactly**
 
